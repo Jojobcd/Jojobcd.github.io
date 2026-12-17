@@ -23,7 +23,7 @@
   const safeUrl = (u) => {
     const s = String(u ?? "").trim();
     if (!s) return "";
-    return /^(https?:|mailto:)/i.test(s) || !/^[a-z][a-z0-9+.-]*:/i.test(s) ? s : "";
+    return /^(https?:|mailto:|tel:)/i.test(s) || !/^[a-z][a-z0-9+.-]*:/i.test(s) ? s : "";
   };
 
   const CATEGORY_LABELS = { data: "Data", fullstack: "Full Stack" };
