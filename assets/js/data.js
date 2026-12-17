@@ -24,6 +24,7 @@ window.PORTFOLIO = {
     availability: ["Freelance", "CDI", "Remote"],
     email: "jjaures077@gmail.com",
     github: "https://github.com/Jojobcd",
+    phone: "+225 05 65 85 25 73",
     linkedin: "",
     cv: "",
   },

@@ -45,6 +45,7 @@
     pin: '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
     file: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/>',
     close: '<path d="M18 6L6 18M6 6l12 12"/>',
+    phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.81.36 1.6.68 2.34a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.74.32 1.53.55 2.34.68A2 2 0 0 1 22 16.92z"/>',
     lock: '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
   };
   const icon = (name) => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${ICONS[name] || ""}</svg>`;
@@ -381,6 +382,7 @@
 
   function ContactLinks(id) {
     const items = [
+      id.phone && { href: `tel:${id.phone.replace(/\s/g, "")}`, label: id.phone, icon: "phone", ext: false },
       id.email && { href: `mailto:${id.email}`, label: id.email, icon: "mail", ext: false },
       id.linkedin && { href: id.linkedin, label: "LinkedIn", icon: "linkedin", ext: true },
       id.github && { href: id.github, label: "GitHub", icon: "github", ext: true },
